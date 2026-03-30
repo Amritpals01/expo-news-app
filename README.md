@@ -16,7 +16,7 @@ This is a starter template for the expo news app tutorial on my YouTube channel.
     npx expo start
    ```
 
-Extra dependencies added here
+Extra dependencies added
 
 - [Axios](https://www.npmjs.com/package/axios)
 - [AsyncStorage](https://react-native-async-storage.github.io/async-storage/docs/install/)
